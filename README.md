@@ -9,7 +9,7 @@ An atmospheric dark theme for **Omarchy 4** featuring deep obsidian-plum velvet 
 - **Signature Obsidian-Plum Palette**: Rich twilight base (`#191523` / `#13101B` / `#0D0B14`) with orchid-lavender (`#C9A0F7`), dusty-rose (`#D48EB6` / `#EB7F9E`), sage-mint, dusk-peach, and horizon-cyan accents.
 - **Window Borders**: 90° gradient transitioning from **Orchid Lavender** (`rgba(C9A0F7ff)`) to **Dusty Rose** (`rgba(D48EB6ff)`).
 - **4K WebP Wallpapers**: 4 curated, cohesive dusk wallpapers in high-quality WebP for fast installs and crisp 4K rendering.
-- **Intros & Seamless Loops**: Every wallpaper includes a matching silent H.264 one-shot intro and seamless ambient loop for Omarchy's wallpaper engine (OWE).
+- **Intros & Seamless Loops**: Matching silent H.264 one-shot intros for the hero wallpapers and seamless ambient loops for every wallpaper in Omarchy's wallpaper engine (OWE).
 - **Complete Omarchy 4 Integration**: Ships `colors.toml` (with `splash_*` and `icon_*` gradient tokens), `shell.toml`, `shell.lock.toml`, `btop.theme`, `chromium.theme`, `keyboard.rgb`, `icons.theme`, matching `unlock.png` / `preview-unlock.png`, and `vencord.theme.css` — with zero ignored legacy config files.
 
 ## 🎬 Wallpapers, Intros & Loops
@@ -18,8 +18,8 @@ An atmospheric dark theme for **Omarchy 4** featuring deep obsidian-plum velvet 
 | :--- | :--- | :--- |
 | `1-midnight-nebula.webp` (4K) | Visor slit laser ignition, anamorphic flare, and rim-light reveal (5.0 s, 30 fps) | Breathing visor halo, dual-tone rim light, and diagonal ember sparks (10.0 s, 24 fps) |
 | `2-velvet-portrait.webp` (4K) | Smooth velvet-plum bloom with bokeh orbs and sakura-lavender petals (4.8 s, 30 fps) | Seamless lavender/rose petals, side-margin bokeh, and soft backlight (10.0 s, 24 fps) |
-| `3-omarchy-dusk.webp` (4K) | Obsidian-plum aura awakening, pixel-art mark reveal, and specular glint (4.5 s, 30 fps) | Minimal breathing twilight aura and drifting dust motes (10.0 s, 24 fps) |
-| `4-velvet-horizon.webp` (4K) | Dusk afterglow lifting behind layered mountain silhouettes (5.0 s, 30 fps) | Seamless twinkling stars, gentle moon halo, and drifting horizon mist (10.0 s, 24 fps) |
+| `3-omarchy-dusk.webp` (4K) | — | Minimal breathing twilight aura and drifting dust motes (10.0 s, 24 fps) |
+| `4-velvet-horizon.webp` (4K) | — | Seamless twinkling stars, gentle moon halo, and drifting horizon mist (10.0 s, 24 fps) |
 
 Toggle intros on or off in Omarchy with:
 
