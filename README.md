@@ -56,12 +56,16 @@ omarchy theme bg intro toggle
 
 ```bash
 omarchy theme install https://github.com/m7sh/velvet-dusk-theme.git
-omarchy theme set "Velvet Dusk"
+omarchy theme set velvet-dusk
 ```
 
-### Manual Installation
+### Manual / Linked Installation (`.lua` files)
+
+Omarchy skips `.lua` files during `omarchy theme install` (Git installs). This repo currently ships no `.lua` files (borders are configured via `colors.toml` and `shell.toml`), but if you want `.lua` overrides (such as a custom `hyprland.lua`) to load as well, clone and link instead:
 
 ```bash
-git clone https://github.com/m7sh/velvet-dusk-theme.git ~/.config/omarchy/themes/velvet-dusk
-omarchy theme set "Velvet Dusk"
+mkdir -p ~/custom-themes ~/.config/omarchy/themes &&
+git clone https://github.com/m7sh/velvet-dusk-theme.git ~/custom-themes/velvet-dusk &&
+ln -sT ~/custom-themes/velvet-dusk ~/.config/omarchy/themes/velvet-dusk &&
+omarchy theme set velvet-dusk
 ```
