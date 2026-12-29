@@ -8,7 +8,7 @@ An atmospheric dark theme for **Omarchy 4** featuring deep obsidian-plum velvet 
 
 - **Signature Obsidian-Plum Palette**: Rich twilight base (`#191523` / `#13101B` / `#0D0B14`) with orchid-lavender (`#C9A0F7`), dusty-rose (`#D48EB6` / `#EB7F9E`), sage-mint, dusk-peach, and horizon-cyan accents.
 - **Window Borders**: 90° gradient transitioning from **Orchid Lavender** (`rgba(C9A0F7ff)`) to **Dusty Rose** (`rgba(D48EB6ff)`).
-- **Wallpapers**: 2 curated dusk wallpapers in crisp WebP for fast installs and sharp playback.
+- **Wallpapers**: 3 curated dusk wallpapers in crisp WebP for fast installs and sharp playback.
 - **Intros & Seamless Loops**: Every wallpaper ships with a matching silent H.264 one-shot intro and seamless ambient loop for Omarchy's wallpaper engine (OWE).
 - **Complete Omarchy 4 Integration**: Ships `colors.toml` (with `splash_*` and `icon_*` gradient tokens), `shell.toml`, `shell.lock.toml`, `btop.theme`, `chromium.theme`, `keyboard.rgb`, `icons.theme`, matching `unlock.png` / `preview-unlock.png`, and `vencord.theme.css` — with zero ignored legacy config files.
 
@@ -18,6 +18,7 @@ An atmospheric dark theme for **Omarchy 4** featuring deep obsidian-plum velvet 
 | :--- | :--- | :--- |
 | `1-midnight-nebula.webp` | Visor slit laser ignition, anamorphic flare, and rim-light reveal (5.0 s, 30 fps) | Breathing visor halo, dual-tone rim light, and diagonal ember sparks (10.0 s, 24 fps) |
 | `2-velvet-portrait.webp` | Smooth velvet-plum bloom with bokeh orbs and sakura-lavender petals (4.8 s, 30 fps) | Seamless lavender/rose petals, side-margin bokeh, and soft backlight (10.0 s, 24 fps) |
+| `3-velvet-ascii-portrait.webp` | Radial ASCII glyph wake-up from the eyes with dusty-rose leading edge (4.5 s, 30 fps) | Shimmering type and 315 drifting dusty-rose glyphs lifting off the left edge; face and choker locked still (16.0 s, 30 fps) |
 
 Toggle intros on or off in Omarchy with:
 
