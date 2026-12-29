@@ -2,7 +2,6 @@ mode = "dark"
 
 # Signature Velvet Dusk palette: obsidian-plum base, orchid-lavender & dusty rose
 accent = "#C9A0F7"
-focus_red = "#EB7F9E"
 selection = "#3B3150"
 selection_background = "#3B3150"
 selection_foreground = "#EDE6F8"
@@ -26,7 +25,6 @@ foreground = "#E4DDF5"
 dark_foreground = "#85799E"
 light_foreground = "#CEC4E6"
 bright_foreground = "#FAF7FF"
-cursor = "#F2D5DF"
 
 # Dusk jewel-pastel syntax accents
 red = "#EB7F9E"
