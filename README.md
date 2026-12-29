@@ -1,52 +1,55 @@
 # 🌌 Velvet Dusk
 
-An aesthetic, modern dark theme featuring deep velvet slate surfaces, soft pastel lavender to dusty rose gradient borders, zero-rounding sharp window styling, and high-contrast pastel typography.
+An atmospheric dark theme for **Omarchy 4** featuring deep obsidian-plum velvet surfaces, orchid-lavender to dusty-rose gradient borders, crisp high-contrast twilight typography, and matching silent intros and seamless loops for every wallpaper.
 
 ![Preview](preview.png)
 
 ## ✨ Features
 
-- **Window Borders**: Elegant 90° gradient transitioning from soft **Pastel Lavender** (`rgba(BFA7DBff)`) to **Dusty Rose Pink** (`rgba(C18FB1ff)`).
-- **Sharp Modern Look**: Zero-rounding borders (`rounding = 0`) for a crisp, clean tiling window aesthetic.
-- **Deep Velvet Slate**: `#1E1E2E` base with `0.90` opacity and blur across terminals and popups.
-- **Comfortable Typography**: Luminous lavender-white (`#CDD6F4`) for maximum readability and zero eye fatigue.
-- **Curated Wallpapers**: 3 high-resolution anime backgrounds included in `backgrounds/`.
-- **Theme Intros & Loops**: Matching silent H.264 intro clips (`backgrounds/intros/`) and seamless ambient loops (`backgrounds/loops/`) for all 3 wallpapers.
-- **Discord / Vesktop Theme**: Complete Vencord theme matching Velvet Dusk with soft lavender and dusty rose accents.
+- **Signature Obsidian-Plum Palette**: Rich twilight base (`#191523` / `#13101B` / `#0D0B14`) with orchid-lavender (`#C9A0F7`), dusty-rose (`#D48EB6` / `#EB7F9E`), sage-mint, dusk-peach, and horizon-cyan accents.
+- **Window Borders**: 90° gradient transitioning from **Orchid Lavender** (`rgba(C9A0F7ff)`) to **Dusty Rose** (`rgba(D48EB6ff)`).
+- **4K WebP Wallpapers**: 4 curated, cohesive dusk wallpapers in high-quality WebP for fast installs and crisp 4K rendering.
+- **Intros & Seamless Loops**: Every wallpaper includes a matching silent H.264 one-shot intro and seamless ambient loop for Omarchy's wallpaper engine (OWE).
+- **Complete Omarchy 4 Integration**: Ships `colors.toml` (with `splash_*` and `icon_*` gradient tokens), `shell.toml`, `shell.lock.toml`, `btop.theme`, `chromium.theme`, `keyboard.rgb`, `icons.theme`, matching `unlock.png` / `preview-unlock.png`, and `vencord.theme.css` — with zero ignored legacy config files.
+
+## 🎬 Wallpapers, Intros & Loops
+
+| Wallpaper | Intro (`backgrounds/intros/`) | Loop (`backgrounds/loops/`) |
+| :--- | :--- | :--- |
+| `1-midnight-nebula.webp` (4K) | Visor slit laser ignition, anamorphic flare, and rim-light reveal (5.0 s, 30 fps) | Breathing visor halo, dual-tone rim light, and diagonal ember sparks (10.0 s, 24 fps) |
+| `2-velvet-portrait.webp` (4K) | Smooth velvet-plum bloom with bokeh orbs and sakura-lavender petals (4.8 s, 30 fps) | Seamless lavender/rose petals, side-margin bokeh, and soft backlight (10.0 s, 24 fps) |
+| `3-omarchy-dusk.webp` (4K) | Obsidian-plum aura awakening, pixel-art mark reveal, and specular glint (4.5 s, 30 fps) | Minimal breathing twilight aura and drifting dust motes (10.0 s, 24 fps) |
+| `4-velvet-horizon.webp` (4K) | Dusk afterglow lifting behind layered mountain silhouettes (5.0 s, 30 fps) | Seamless twinkling stars, gentle moon halo, and drifting horizon mist (10.0 s, 24 fps) |
+
+Toggle intros on or off in Omarchy with:
+
+```bash
+omarchy theme bg intro toggle
+```
+
+## 🔒 Unlock Screen
+
+![Unlock Preview](preview-unlock.png)
 
 ## 🎨 Palette
 
 | Role | Color | Hex |
 | :--- | :--- | :--- |
-| **Background** | Deep Velvet Slate | `#1E1E2E` |
-| **Dark Background** | Midnight Mantle | `#181825` |
-| **Surface** | Dark Slate Card | `#313244` |
-| **Foreground** | Lavender White | `#CDD6F4` |
-| **Muted Text** | Twilight Slate | `#6C7086` |
-| **Selection** | Slate Charcoal | `#45475A` |
-| **Active Border** | Lavender ➔ Rose Pink (90°) | `rgba(BFA7DBff)` ➔ `rgba(C18FB1ff)` |
-| **Inactive Border** | Slate Outline | `rgba(313244aa)` |
+| **Background** | Obsidian Plum | `#191523` |
+| **Dark Background** | Midnight Mantle | `#13101B` |
+| **Darker Background** | Deep Velvet Void | `#0D0B14` |
+| **Surface** | Velvet Slate Card | `#292338` |
+| **Selection** | Plum Charcoal | `#3B3150` |
+| **Foreground** | Lavender Ivory | `#E4DDF5` |
+| **Muted Text** | Dusk Slate | `#6E6385` |
+| **Accent** | Orchid Lavender | `#C9A0F7` |
+| **Active Border** | Lavender → Dusty Rose (90°) | `rgba(C9A0F7ff)` → `rgba(D48EB6ff)` |
+| **Inactive Border** | Velvet Outline | `rgba(292338aa)` |
 
 ### ANSI Colors
 
-- **Normal**: `Black #313244` | `Red #F38BA8` | `Green #A6E3A1` | `Yellow #FAB387` | `Blue #89B4FA` | `Magenta #CBA6F7` | `Cyan #89DCEB` | `White #CDD6F4`
-- **Bright**: `Black #585B70` | `Red #FF8EAB` | `Green #B7F0B2` | `Yellow #FBE8BA` | `Blue #A6C8FF` | `Magenta #DFB8FF` | `Cyan #A6EDFB` | `White #FFFFFF`
-
-## 🎬 Intros & Loops
-
-Each wallpaper in `backgrounds/` includes a matching one-shot intro and seamless ambient loop for Omarchy's wallpaper engine:
-
-| Wallpaper | Intro (`backgrounds/intros/`) | Loop (`backgrounds/loops/`) |
-| :--- | :--- | :--- |
-| `1-anime-frame.png` | Kinetic 6-panel alternating split reveal with glowing dividers (5.0 s, 30 fps) | Per-panel elemental ambient glow and rising motes (8.0 s, 24 fps) |
-| `2-alini.png` | Velvet halo bloom with bokeh orbs and drifting lavender petals (4.8 s, 30 fps) | Seamless sakura-lavender petals, side-margin bokeh, and soft backlight (10.0 s, 24 fps) |
-| `3-midnight-nebula.jpg` | Visor slit laser ignition, anamorphic flare, and rim-light reveal (5.0 s, 30 fps) | Breathing visor halo, dual-tone rim light, and diagonal ember sparks (10.0 s, 24 fps) |
-
-You can toggle intros on or off in Omarchy with:
-
-```bash
-omarchy theme bg intro toggle
-```
+- **Normal**: `Black #292338` | `Red #EB7F9E` | `Green #98DCBA` | `Yellow #F2BC94` | `Blue #8FB3F7` | `Magenta #C9A0F7` | `Cyan #87D3E6` | `White #E4DDF5`
+- **Bright**: `Black #54486B` | `Red #F79EB8` | `Green #B3ECD0` | `Yellow #FAD2B4` | `Blue #ADC9FF` | `Magenta #DFC2FF` | `Cyan #A8E3F2` | `White #FAF7FF`
 
 ## 🚀 Installation
 
@@ -58,8 +61,6 @@ omarchy theme set "Velvet Dusk"
 ```
 
 ### Manual Installation
-
-Clone into your Omarchy themes folder:
 
 ```bash
 git clone https://github.com/m7sh/velvet-dusk-theme.git ~/.config/omarchy/themes/velvet-dusk

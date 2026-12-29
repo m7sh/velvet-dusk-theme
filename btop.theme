@@ -1,0 +1,93 @@
+# Main background
+theme[main_bg]="#191523"
+
+# Main text color
+theme[main_fg]="#E4DDF5"
+
+# Title color for boxes
+theme[title]="#C9A0F7"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#87D3E6"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3B3150"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#FAF7FF"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6E6385"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#EDE6F8"
+
+# Background color of the percentage meters
+theme[meter_bg]="#292338"
+
+# Misc colors for processes box
+theme[proc_misc]="#D48EB6"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#54486B"
+theme[mem_box]="#54486B"
+theme[net_box]="#54486B"
+theme[proc_box]="#54486B"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3B3150"
+
+# Temperature graph color (Sage Mint -> Warm Peach -> Dusty Rose)
+theme[temp_start]="#98DCBA"
+theme[temp_mid]="#F2BC94"
+theme[temp_end]="#EB7F9E"
+
+# CPU graph colors (Periwinkle -> Orchid Lavender -> Dusty Rose)
+theme[cpu_start]="#8FB3F7"
+theme[cpu_mid]="#C9A0F7"
+theme[cpu_end]="#EB7F9E"
+
+# Mem/Disk free meter
+theme[free_start]="#87D3E6"
+theme[free_mid]="#8FB3F7"
+theme[free_end]="#C9A0F7"
+
+# Mem/Disk cached meter
+theme[cached_start]="#98DCBA"
+theme[cached_mid]="#87D3E6"
+theme[cached_end]="#CEC4E6"
+
+# Mem/Disk available meter
+theme[available_start]="#C9A0F7"
+theme[available_mid]="#8FB3F7"
+theme[available_end]="#87D3E6"
+
+# Mem/Disk used meter
+theme[used_start]="#F2BC94"
+theme[used_mid]="#D48EB6"
+theme[used_end]="#EB7F9E"
+
+# Download graph colors
+theme[download_start]="#87D3E6"
+theme[download_mid]="#8FB3F7"
+theme[download_end]="#C9A0F7"
+
+# Upload graph colors
+theme[upload_start]="#D48EB6"
+theme[upload_mid]="#C9A0F7"
+theme[upload_end]="#DFC2FF"
+
+# Process box color gradient
+theme[process_start]="#8FB3F7"
+theme[process_mid]="#C9A0F7"
+theme[process_end]="#EB7F9E"
+
+# Graph gradient colors
+theme[gradient_color_0]="#13101B"
+theme[gradient_color_1]="#292338"
+theme[gradient_color_2]="#54486B"
+theme[gradient_color_3]="#8FB3F7"
+theme[gradient_color_4]="#87D3E6"
+theme[gradient_color_5]="#C9A0F7"
+theme[gradient_color_6]="#D48EB6"
+theme[gradient_color_7]="#FAF7FF"

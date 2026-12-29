@@ -1,40 +1,40 @@
-# Omarchy shell surfaces matching user screenshot
+# Omarchy shell surfaces for Velvet Dusk
 
 [bar]
-background       = "#1E1E2E"
+background       = "#191523"
 background-alpha = 0.92
-text             = "#CDD6F4"
-active           = "#CBA6F7"
+text             = "#E4DDF5"
+active           = "#C9A0F7"
 scale-with-font  = true
 size-horizontal  = 26
 size-vertical    = 28
 
 [hyprland]
-active-border            = "#BFA7DB #C18FB1 90deg"
-active-border-foreground = "#CDD6F4"
+active-border            = "#C9A0F7 #D48EB6 90deg"
+active-border-foreground = "#E4DDF5"
 
 [controls]
-normal-color        = "#CDD6F4"
+normal-color        = "#E4DDF5"
 normal-fill-alpha   = 0.06
-normal-border       = "#313244"
+normal-border       = "#292338"
 normal-border-width = 1
-normal-border-alpha = 0.6
+normal-border-alpha = 0.65
 
-hover-cursor-color        = "#FFFFFF"
+hover-cursor-color        = "#FAF7FF"
 hover-cursor-fill-alpha   = 0.14
-hover-cursor-border       = "#CBA6F7"
+hover-cursor-border       = "#C9A0F7"
 hover-cursor-border-width = 1
-hover-cursor-border-alpha = 0.7
+hover-cursor-border-alpha = 0.75
 
-focus-color        = "#FFFFFF"
-focus-fill-alpha   = 0.14
-focus-border       = "#CBA6F7"
+focus-color        = "#FAF7FF"
+focus-fill-alpha   = 0.15
+focus-border       = "#C9A0F7"
 focus-border-width = 1
-focus-border-alpha = 0.9
+focus-border-alpha = 0.92
 
-selected-color        = "#FFFFFF"
-selected-fill-alpha   = 0.25
-selected-border       = "#CBA6F7"
+selected-color        = "#FAF7FF"
+selected-fill-alpha   = 0.24
+selected-border       = "#D48EB6"
 selected-border-width = 0
 selected-border-alpha = 1.0
 
@@ -49,85 +49,85 @@ scale-with-font = true
 base-size = 12
 
 [popups]
-background       = "#1E1E2E"
+background       = "#191523"
 background-alpha = 0.94
-text             = "#CDD6F4"
+text             = "#E4DDF5"
 border           = "hyprland.active-border"
 border-alpha     = 1.0
 
 [tooltip]
-background       = "#181825"
+background       = "#13101B"
 background-alpha = 0.97
-text             = "#CDD6F4"
+text             = "#E4DDF5"
 border           = "hyprland.active-border-foreground"
 border-alpha     = 1.0
 
 [notifications]
-background       = "#1E1E2E"
+background       = "#191523"
 background-alpha = 0.95
-text             = "#CDD6F4"
+text             = "#E4DDF5"
 border           = "hyprland.active-border"
 border-alpha     = 1.0
-countdown        = "#CBA6F7"
+countdown        = "#C9A0F7"
 
 [launcher]
-background                = "#1E1E2E"
+background                = "#191523"
 background-alpha          = 0.90
-text                      = "#CDD6F4"
+text                      = "#E4DDF5"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
-scrim                     = "#11111B"
-scrim-alpha               = 0.55
-selected-background       = "#45475A"
-selected-background-alpha = 0.8
-selected-text             = "#CDD6F4"
-selected-border           = "hyprland.active-border-foreground"
-selected-border-alpha     = 0.5
+scrim                     = "#0D0B14"
+scrim-alpha               = 0.58
+selected-background       = "#3B3150"
+selected-background-alpha = 0.82
+selected-text             = "#FAF7FF"
+selected-border           = "#C9A0F7"
+selected-border-alpha     = 0.55
 
 [menu]
-background                = "#1E1E2E"
+background                = "#191523"
 background-alpha          = 0.92
-text                      = "#CDD6F4"
+text                      = "#E4DDF5"
 border                    = "hyprland.active-border-foreground"
 border-alpha              = 1.0
-scrim                     = "#11111B"
-scrim-alpha               = 0.55
-selected-background       = "#45475A"
-selected-background-alpha = 0.8
-selected-text             = "#CDD6F4"
-selected-border           = "hyprland.active-border-foreground"
-selected-border-alpha     = 0.5
+scrim                     = "#0D0B14"
+scrim-alpha               = 0.58
+selected-background       = "#3B3150"
+selected-background-alpha = 0.82
+selected-text             = "#FAF7FF"
+selected-border           = "#C9A0F7"
+selected-border-alpha     = 0.55
 
 [polkit]
-background       = "#1E1E2E"
+background       = "#191523"
 background-alpha = 1.0
-text             = "#CDD6F4"
-text-error       = "#F38BA8"
+text             = "#E4DDF5"
+text-error       = "#EB7F9E"
 border           = "hyprland.active-border"
-border-error     = "#F38BA8"
+border-error     = "#EB7F9E"
 border-alpha     = 1.0
-scrim            = "#11111B"
-scrim-alpha      = 0.55
-accent           = "#CBA6F7"
+scrim            = "#0D0B14"
+scrim-alpha      = 0.58
+accent           = "#C9A0F7"
 
 [lock]
-background       = "#1E1E2E"
+background       = "#191523"
 background-alpha = 0.88
-text             = "#CDD6F4"
-placeholder      = "#7F849C"
-text-error       = "#F38BA8"
+text             = "#E4DDF5"
+placeholder      = "#85799E"
+text-error       = "#EB7F9E"
 border           = "hyprland.active-border"
 border-active    = "hyprland.active-border"
-border-error     = "#F38BA8"
+border-error     = "#EB7F9E"
 border-alpha     = 1.0
-selection        = "#CBA6F7"
+selection        = "#C9A0F7"
 selection-alpha  = 0.45
 
 [image-picker]
-scrim                   = "#11111B"
-scrim-alpha             = 0.55
-text                    = "#CDD6F4"
-selected-border         = "#CBA6F7"
+scrim                   = "#0D0B14"
+scrim-alpha             = 0.58
+text                    = "#E4DDF5"
+selected-border         = "#C9A0F7"
 selected-border-alpha   = 1.0
-unselected-border       = "#313244"
-unselected-border-alpha = 0.5
+unselected-border       = "#292338"
+unselected-border-alpha = 0.55

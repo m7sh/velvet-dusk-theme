@@ -1,39 +1,39 @@
 /**
 * @name Velvet Dusk
 * @author @mush
-* @version 1.1.0
-* @description Velvet Dusk theme for Discord - deep velvet slate surfaces, soft lavender, and dusty rose accents
-* @source https://omarchy.org/
+* @version 2.0.0
+* @description Velvet Dusk theme for Discord - obsidian plum surfaces, orchid lavender, and dusty rose accents
+* @source https://github.com/m7sh/velvet-dusk-theme
 **/
 
 :root {
     /* Velvet Dusk Base16 Palette */
-    --base00: #181825; /* Dark background (Mantle) - sidebar, secondary surfaces */
-    --base01: #1E1E2E; /* Primary background (Base) - chat timeline */
-    --base02: #262738; /* Raised surface / cards / input background */
-    --base03: #313244; /* Surface 0 / subtle borders / inactive buttons */
-    --base04: #45475A; /* Surface 1 / borders / popout edges / muted icons */
-    --base05: #CDD6F4; /* Primary foreground text / luminous lavender-white */
-    --base06: #BAC2DE; /* Secondary text / subtext / channel names */
-    --base07: #FFFFFF; /* High contrast / active text / pure white headers */
-    --base08: #F38BA8; /* Red / danger / errors / DND status */
-    --base09: #FAB387; /* Peach / orange / idle / warning */
-    --base0A: #F9E2AF; /* Warm yellow / notices / highlights */
-    --base0B: #A6E3A1; /* Sage green / success / online status */
-    --base0C: #89DCEB; /* Sky cyan / info / code attrs */
-    --base0D: #CBA6F7; /* Soft lavender / primary brand accent / blurple */
-    --base0E: #DFB8FF; /* Bright lavender / hover accents / keywords */
-    --base0F: #C18FB1; /* Dusty rose / unread pill / server booster */
+    --base00: #13101B; /* Dark background (Mantle) - sidebar, secondary surfaces */
+    --base01: #191523; /* Primary background (Base) - chat timeline */
+    --base02: #211C2E; /* Raised surface / cards / input background */
+    --base03: #292338; /* Surface 0 / subtle borders / inactive buttons */
+    --base04: #3B3150; /* Surface 1 / borders / popout edges / muted icons */
+    --base05: #E4DDF5; /* Primary foreground text / warm lavender-ivory */
+    --base06: #CEC4E6; /* Secondary text / subtext / channel names */
+    --base07: #FAF7FF; /* High contrast / active text / bright headers */
+    --base08: #EB7F9E; /* Dusty rose-coral / danger / errors / DND status */
+    --base09: #F2BC94; /* Dusk peach / orange / idle / warning */
+    --base0A: #F0D5A8; /* Amber silk / notices / highlights */
+    --base0B: #98DCBA; /* Sage mint / success / online status */
+    --base0C: #87D3E6; /* Horizon cyan / info / code attrs */
+    --base0D: #C9A0F7; /* Orchid lavender / primary brand accent */
+    --base0E: #DFC2FF; /* Bright lavender / hover accents / keywords */
+    --base0F: #D48EB6; /* Dusty rose / unread pill / server booster */
 
     /* Semantic Velvet Dusk extensions */
-    --base-crust: #11111B; /* Deepest dark - guilds rail, lowest base */
+    --base-crust: #0D0B14; /* Deepest dark - guilds rail, lowest base */
     --vd-accent: var(--base0D);
     --vd-accent-bright: var(--base0E);
     --vd-unread: var(--base0F);
-    --vd-rose: #C18FB1;
-    --vd-mention-glow-1: #BFA7DB;
-    --vd-mention-glow-2: #C18FB1;
-    --vd-mention-glow-3: #DFB8FF;
+    --vd-rose: #D48EB6;
+    --vd-mention-glow-1: #C9A0F7;
+    --vd-mention-glow-2: #D48EB6;
+    --vd-mention-glow-3: #DFC2FF;
 
     /* Typography */
     --font: "Maple Mono", "gg sans", sans-serif;
